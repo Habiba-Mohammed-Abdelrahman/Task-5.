@@ -1,0 +1,393 @@
+*{
+    padding:0%;
+    margin: 0%;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    height: 75px;
+    width: 100%;
+    background-color: white;
+    position: fixed;
+    z-index: 1;
+}
+
+nav a{
+    color: gray;
+}
+
+a{
+    text-decoration: none;
+    margin: 15px;
+}
+
+nav button{
+    padding: 15px;
+    margin:15px;
+    color: #8053D6;
+    background-color: white;
+    border: #8053D6 solid 1px;
+    border-radius: 25px;
+    margin-right: 150px;
+}
+
+nav img{
+    margin:15px;
+    margin-left: 150px;
+}
+
+nav a:hover{
+    color: #8053D6;
+}
+
+nav a.active{
+    color: #8053D6;
+}
+
+/*  ...............................................  */
+
+.sec1{
+    width: 100%;
+    height: 100vh;
+    background-color: #F6F2FF;
+    padding: 150px;
+    display: flex;
+}
+
+h1{
+    font-size: 60px;
+    letter-spacing: -4px;
+}
+
+.image-sec1{
+    width: 32%;
+    margin-left: 350px;
+}
+
+.image-sec1 img{
+    width: 100%;
+    background-color: #E6E2FF;
+    padding: 20px;
+    border-radius: 50%;
+    border: 1px solid hsl(251, 25%, 78%);
+    overflow: visible;
+    margin-top: 60px;
+    position: relative;
+}
+
+.sec1 h6,span{
+    color: #8053D6;
+}
+
+.sec1 p{
+    color: rgb(74, 73, 73);
+}
+
+.sec1 button{
+    background-color: #8053D6;
+    color: white;
+    border: none;
+    border-radius: 35px;
+    padding: 20px 30px;
+    font-size: 16px;
+    transition-duration: 0.2s;
+    margin-top: 20px
+}
+
+.sec1 h6,h1,p,button{
+    padding: 20px 0;
+}
+
+.sec1 h6{
+    letter-spacing: 2px;
+}
+
+.sec1 button:hover{
+   background-color: #5935A4;
+   transform: translateY(-5px);
+}
+
+/*  .........................................................  */
+
+.sec2{
+    height: 90vh;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+    margin: 30px;
+
+}
+
+.image-sec2{
+    width: 50%;
+    margin: 20px;
+    padding: 100px;
+}
+
+.image-sec2 img{
+    width: 100%;
+    background-color: #E6E2FF ;
+    border-radius: 80% 80% 100% 100%;
+}
+
+.sec2 h6,h2{
+    margin: 20px 0;
+}
+
+.sec2 h6{
+    letter-spacing: 3px;
+    color: #6e40d1;
+    margin:40px 0;
+}
+
+.sec2 h2{
+    font-size: 70px;
+    letter-spacing: -4px;
+}
+
+.sec2 a{
+    color: #6e40d1;
+    text-decoration: none;
+    margin: 40px 0 40px -1px;
+}
+
+.text-sec2{
+    padding: 100px;
+}
+
+.sec2 p{
+    color: rgb(74, 73, 73);
+    font-size: 17px;
+}
+
+/* ..................................... */
+
+.sec3{
+    width: 100%;
+    height: 110vh;
+    padding: 100px;
+    background-color: #F6F2FF;
+}
+
+.cards{
+    display: flex;
+    flex-wrap: wrap;
+    margin: 50px 50px 50px 100px;
+    
+}
+
+.card{
+    width: 30%;
+    background-color: white;
+    margin: 10px;
+    border-radius: 25px;
+    padding: 20px;
+    border: 1px solid rgba(128, 128, 128, 0.316);
+    position: relative;
+    transition-duration: 0.3s;
+    height: 250px;
+    
+}
+
+.sec3 button{
+    background-color:#F6F2FF;
+    border: none;
+    width: 30px;
+    height: 30px;
+    border-radius:50%;
+    text-align: center;
+    position: absolute;
+    bottom: 30px;
+    right: 10px;
+    font-size: larger;
+    text-align: center;
+    padding-bottom: 40px;
+}
+
+.card .card-link {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    z-index: 2;
+}
+
+.card:hover{
+    box-shadow: 0 18px 38px rgba(43, 30, 70, .09);
+    border-color: #8053D6;
+    bottom: 10px;
+}
+
+.sec3-h5{
+    letter-spacing: 3px;
+    color: #5935A4;
+    font-size: x-small;
+}
+
+.sec3-h2{
+    font-size: xx-large;
+}
+
+/* ....................................... */
+
+.sec4{
+    height: 100vh;
+    width: 100%;
+    margin: 20px;
+    padding: 150px;
+}
+
+.sec4 h2{
+    font-size: xx-large;
+    margin-bottom: 30px;
+}
+
+.sec4 p{
+    color: #5935A4;
+    letter-spacing: 2px;
+}
+
+.img-sec4{
+    height: 200px;
+    overflow: hidden;
+}
+
+.sec4 img{
+    width: 100%;
+}
+
+.cards-sec4{
+    display: flex;
+}
+
+.card-sec4{
+    margin: 0 15px;
+    border: 1px solid rgb(217, 209, 209);
+    border-radius: 25px;
+    overflow: hidden;
+    transition-duration: 0.3s;
+    position: relative;
+}
+
+.text-sec4{
+    padding: 0 20px;
+}
+
+.card-sec4:hover{
+    box-shadow: 0 18px 38px rgba(43, 30, 70, .09);
+    border-color: #8053D6;
+    bottom: 10px;
+}
+
+/* ...................................................... */
+
+.sec5{
+    width: 100%;
+    height: 60vh;
+    display: flex;
+    background-color: #1c0d2f;
+    color: white;
+    padding: 100px;
+    padding-bottom: 50px;
+    border: 1px solid gray;
+}
+
+.text-sec5{
+    padding: 0px 100px;
+}
+
+#p-span{
+    color:#8d60e0;
+}
+
+.sec5 h2{
+    font-size: xx-large;
+}
+
+#p-gray{
+    color: rgba(217, 207, 218, 0.485);
+    font-size: x-large;
+}
+
+.card-sec5{
+    border: 1px solid gray;
+    border-radius: 25px;
+    display: flex;
+    justify-content: space-between;
+    height: 100px;
+    width: 700px;
+    background-color: rgb(24, 9, 41);
+    position: relative;
+    margin: 20px;
+}
+
+.icon-sec5,.arrow-sec5,.text-card-sec5 p{
+    color: #C5AAFF;
+}
+
+.icon-sec5{
+    background-color: #64577661;
+    width: 40px;
+    height: 40px;
+    border-radius: 15px;
+    text-align: center;
+    font-size: x-large;
+    margin-top: 25px;
+    margin-left: 25px;
+}
+
+.text-card-sec5{
+    margin-left: -290px;
+    margin-top: 15px;
+}
+
+#two{
+    margin-left:-340px;
+}
+
+.arrow-sec5{
+    margin-top: 40px;
+    margin-right: 20px;
+}
+
+/* ....................................................... */
+
+footer{
+    background-color: rgb(20, 3, 26);
+    height: 40vh;
+    padding: 50px;
+    color: #F6F2FF;
+}
+
+footer a{
+    color: #E6E2FF;
+}
+
+.fot{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 0;
+}
+
+.sub-fot h3,h4,p{
+    margin: -10px 0;
+}
+
+#sub-fot-one{
+    margin-left: -270px;
+}
+
+footer p,h4,a{
+    color: #e0d6f9;
+}
+
+footer a:hover{
+    color: #8053D6;
+}
